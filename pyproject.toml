@@ -7,7 +7,7 @@ name = "secrets-guard"
 version = "0.1.0"
 description = "Scan code and git commits for leaked API keys, tokens and passwords."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 dependencies = []
 
